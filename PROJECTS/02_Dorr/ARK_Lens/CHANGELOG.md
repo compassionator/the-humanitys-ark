@@ -2,6 +2,8 @@
 
 ## Unreleased — architecture and proof milestones
 
+- Recorded the already-present display-only Dorr colour alignment: Strong Match uses Yellow / Opportunity, Review uses Purple / Question, Low Match and Ignore use neutral gray, explicit blocker/threat evidence uses muted red, and Applied uses Green / Done; Blue remains unused for fit state. Scores, thresholds, workflow keys, stored data, labels, and exports are unchanged.
+- Recorded the already-present popup session timer, calculated from existing `started_at`, `stopped_at`, and `captured_count` values and refreshed only while the popup is open. No background ticking process, session-history store, or schema change was added.
 - Completed JOB_XB4: Chrome, Firefox, and Safari Job packages contain 54 exact files with 51 byte-identical shared files; shared product metadata and manual-gate readiness are now protected, while Firefox/Safari live validation remains pending.
 - Added JOB_XB2/XB3 thin Firefox and Safari Job shells over one shared 51-file Job payload, with exact 54-file package/ZIP/checksum parity gates; Chrome behavior is preserved and live Firefox/Safari validation remains pending.
 - Established JOB_XB1 with a shared browser-capability boundary, canonical Job runtime order, and centralized storage/session contracts; all Chrome behavior and persisted data shapes remain protected, and this is the prerequisite for thin Firefox and Safari Job shells.

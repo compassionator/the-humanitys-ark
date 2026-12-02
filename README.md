@@ -11,13 +11,14 @@ It is a repository of foundations, texts, and projects intended to carry forward
 3. `HIGH_LEVEL_QA.md`
 4. `SIMORGH_BOOT_SEQUENCE.md`
 5. `PROJECTS_SONG_SEED_TOOL.md`
-6. `PROJECTS/01_Kernel/README.md`
-7. `PROJECTS/01_Kernel/01_ARK_ARCHITECTURE.md`
-8. `PROJECTS/01_Kernel/02_MICROKERNEL_SPEC.md`
-9. `PROJECTS/01_Kernel/09_MEMORY_PROVENANCE.md`
-10. `PROJECTS/02_Dorr/README.md`
-11. `PROJECTS/02_Dorr/DORR_GRAMMAR.md`
-12. `PROJECTS/02_Dorr/ARK_Lens/README.md`
+6. `PROJECT_INDEX.md`
+7. `PROJECTS/01_Kernel/README.md`
+8. `PROJECTS/01_Kernel/01_ARK_ARCHITECTURE.md`
+9. `PROJECTS/01_Kernel/02_MICROKERNEL_SPEC.md`
+10. `PROJECTS/01_Kernel/09_MEMORY_PROVENANCE.md`
+11. `PROJECTS/02_Dorr/README.md`
+12. `PROJECTS/02_Dorr/DORR_GRAMMAR.md`
+13. `PROJECTS/02_Dorr/ARK_Lens/README.md`
 
 ## Core separation
 
@@ -29,6 +30,7 @@ It is a repository of foundations, texts, and projects intended to carry forward
 ## Structure
 
 - Root = constitution / intent / high-level philosophy
+- `PROJECT_INDEX.md` = preservation map from 44 notebook slices to their public owning sources; not a status ledger or forced folder plan
 - `PROJECTS/01_Kernel/` = governor / council architecture / microkernel
 - `PROJECTS/02_Dorr/` = Dorr framework and [canonical colour/time grammar](PROJECTS/02_Dorr/DORR_GRAMMAR.md), consumed by [ARK Lens](PROJECTS/02_Dorr/ARK_Lens/README.md) as its working local-first browser interface
 - `PROJECTS/03_Honarestan/` = education / narrative track
