@@ -226,6 +226,7 @@ ARK Lens consumes canonical meaning rather than redefining it:
 
 Detailed proof and gate records:
 
+- [Feed Lens UX discovery and delivery direction](FEED_LENS_UX_DISCOVERY.md) — agreed whole and primary UX directions, open technical decisions, Dorr negation discovery, and the parked AI Session Lens seed; no product implementation is claimed
 - [FEED_P0 LinkedIn Feed extraction proof](FEED_P0_LINKEDIN_EXTRACTION_PROOF.md)
 - [Firefox desktop Feed shell](FX_P0_FIREFOX_FEED_SHELL.md)
 - [Firefox Android Feed gate](FX_P0_FIREFOX_ANDROID_FEED_GATE.md)
@@ -267,8 +268,8 @@ npm.cmd run test:visual
 ## Roadmap
 
 1. Friends run the Firefox and Safari Job manual gates when hardware is available.
-2. The owner completes the mobile and desktop Feed popup/report designs.
-3. Review and freeze the Feed UX states.
+2. Review the explicitly open decisions in the [Feed Lens UX discovery](FEED_LENS_UX_DISCOVERY.md); its whole and primary UX directions are agreed, but detailed UX and technical contracts remain open.
+3. Freeze the narrow Feed acceptance journey, UX states, and contracts.
 4. Start the browser-neutral Feed view-model contract.
 5. Implement one shared responsive Feed experience after design approval.
 6. Add local DORR rules, Feed parking, and controlled source expansion later.
